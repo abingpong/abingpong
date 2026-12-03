@@ -1,13 +1,24 @@
-## Halo, aku Nabil
+<a href="https://www.nabilsyah.my.id/">
+  <img src="./assets/banner.svg" alt="Nabil — Film, Web, IoT. Teknik Komputer PENS." width="100%">
+</a>
 
-Aku mahasiswa D4 Teknik Komputer di Politeknik Elektronika Negeri Surabaya (PENS). Aku belajar pengembangan web dengan membuat proyek yang bisa langsung dipakai, dari situs informasi sampai aplikasi sederhana.
+<p align="center">Mahasiswa Teknik Komputer di PENS. Bercerita lewat film, membangun ide lewat web dan IoT.</p>
 
-### Proyek pilihan
+### Proyek digital
 
-| Proyek | Yang bisa dilakukan |
-| --- | --- |
-| [KasirSederhana](https://github.com/abingpong/KasirSederhana) | Kelola katalog barang dan susun pesanan untuk warung dengan Expo dan Cloud Firestore. |
-| [Rinal Trans](https://github.com/abingpong/rinaltrans) | Lihat katalog armada sewa mobil dan hubungi penyedia layanan lewat WhatsApp. |
-| [Bakoelminyak](https://github.com/abingpong/bakoelminyak) | Kalkulator di browser untuk menghitung pendapatan, laba atau rugi, dan hasil penjualan per karton. |
+<p align="center">
+  <a href="https://rinaltrans.vercel.app/"><img src="./assets/rinaltrans.svg" alt="Rinal Trans — sewa mobil, pesan lewat WhatsApp" width="49%"></a>
+  <a href="https://tekkomc.vercel.app/"><img src="./assets/ruangkelas.svg" alt="Ruang Kelas — pengingat tugas lewat Telegram" width="49%"></a>
+</p>
 
-[Portofolio](https://www.nabilsyah.my.id/) · [LinkedIn](https://www.linkedin.com/in/muhammadnabilsyahputra)
+### Alat yang aku pakai
+
+<img src="./assets/tools.svg" alt="After Effects, Audition, Premiere Pro, Illustrator, CapCut, Canva, VS Code, Arduino IDE, Proteus, MATLAB, Xilinx ISE, Vercel, Cloudflare, Supabase, Firebase" width="100%">
+
+### Terhubung
+
+<p align="center">
+  <a href="https://www.nabilsyah.my.id/"><img src="./assets/btn-portofolio.svg" alt="Portofolio" height="48"></a>
+  <a href="https://www.linkedin.com/in/muhammad-nabil-syah-putra-86880b318"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="48"></a>
+  <a href="https://instagram.com/abilll.sp"><img src="./assets/btn-instagram.svg" alt="Instagram" height="48"></a>
+</p>
